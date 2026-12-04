@@ -64,7 +64,7 @@ Nació de una idea simple: **descargar un video no debería ser complicado**. Na
   </tr>
 </table>
 
-<sub>Las portadas de juegos salen de mis propias partidas. Los demás videos y canales son de ejemplo, hechos solo para mostrar la app.</sub>
+<sub>Todas las portadas de las capturas salen de mis propias partidas.</sub>
 
 ## 🎯 Objetivos
 
