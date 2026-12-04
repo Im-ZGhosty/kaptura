@@ -13,7 +13,7 @@ Creado por **ImZGhosty**
 ## Cómo instalar
 
 1. Entra a [Releases](https://github.com/Im-ZGhosty/kaptura/releases).
-2. Descarga **Kaptura-Setup-2.0.0.dev1.exe** (o el instalador más nuevo).
+2. Descarga **Kaptura-Setup-1.0.0.dev1.exe** (o el instalador más nuevo).
 3. Ábrelo y sigue los pasos. No necesitas permisos de administrador.
 
 Después Kaptura se actualiza sola.
@@ -22,7 +22,7 @@ Después Kaptura se actualiza sola.
 
 Kaptura es un programa para Windows que guarda en tu PC los videos que ves en internet. Lo pensamos para que sea **rápido, ligero y muy fácil de usar**, sin pantallas llenas de opciones raras. Pegas un link, eliges si lo quieres como video, solo audio o listo para WhatsApp, y Kaptura hace el resto mientras tú sigues con lo tuyo.
 
-> Kaptura está en desarrollo. Hoy existe una **versión de consola** que ya funciona y se está construyendo la **app de escritorio**, con ventanas, animaciones y su propio instalador.
+> Kaptura está en desarrollo y se acerca a su **primera versión**: una app de escritorio con ventanas, animaciones, su propio instalador y actualizaciones automáticas.
 
 ## Lo que puedes hacer
 
@@ -52,7 +52,7 @@ Kaptura es un programa para Windows que guarda en tu PC los videos que ves en in
 
 ## Hoja de ruta
 
-### Versión 2.0, la app de escritorio
+### Versión 1.0, la app de escritorio
 
 - [x] Prototipo de la app con el estilo "Carrete"
 - [x] Núcleo de descargas con ajustes, historial, WhatsApp y cookies del navegador
@@ -66,7 +66,7 @@ Kaptura es un programa para Windows que guarda en tu PC los videos que ves en in
 - [ ] Firma digital del instalador
 - [x] Actualizaciones automáticas desde GitHub, también para el programa que descarga los videos
 - [ ] Página de descarga
-- [ ] Pruebas en Windows 10 y 11 y versión 2.0.0
+- [ ] Pruebas en Windows 10 y 11 y versión 1.0.0
 
 ### Después
 
