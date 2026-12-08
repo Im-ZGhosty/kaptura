@@ -48,9 +48,19 @@ body:
     validations:
       required: true
   - type: textarea
-    id: archivos
+    id: registro
     attributes:
-      label: Captura y archivo de registro
+      label: Archivo de registro (kaptura.log)
       description: |
-        Arrastra aquí una captura de lo que viste y el archivo **kaptura.log**.
-        Para encontrarlo, pulsa **Windows + R**, escribe `%LOCALAPPDATA%\Kaptura\logs` y pulsa Enter.
+        Es lo más útil para encontrar el problema: ahí Kaptura anota lo que hizo y qué falló. Puede incluir links de videos y carpetas de tu PC, así que si quieres revísalo antes de subirlo.
+        1. Pulsa **Windows + R**
+        2. Escribe `%LOCALAPPDATA%\Kaptura\logs` y pulsa **Enter**
+        3. Arrastra aquí el archivo **kaptura.log**
+      placeholder: Arrastra aquí kaptura.log
+    validations:
+      required: true
+  - type: textarea
+    id: captura
+    attributes:
+      label: Captura de pantalla
+      description: Si puedes, arrastra aquí una captura de lo que viste.
