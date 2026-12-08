@@ -1,0 +1,56 @@
+name: 🐞 Reportar un error
+description: Algo no funciona como debería en Kaptura.
+title: "[Error] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por avisar. Con estos datos es mucho más fácil encontrar y arreglar el problema.
+  - type: textarea
+    id: que-paso
+    attributes:
+      label: ¿Qué pasó?
+      description: Cuenta qué viste y qué esperabas que pasara.
+      placeholder: Al pulsar Descargar sale «No se pudo descargar».
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: ¿Qué estabas haciendo?
+      description: Los pasos para que vuelva a pasar, si los sabes.
+      placeholder: |
+        1. Pegué un link de YouTube
+        2. Elegí Solo audio
+        3. Pulsé Descargar
+  - type: input
+    id: link
+    attributes:
+      label: Link del video
+      description: Solo si no es privado. Ayuda a probar el mismo caso.
+      placeholder: https://...
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Kaptura
+      description: La ves en Ajustes, al pulsar «Buscar ahora».
+      placeholder: 1.0.0b6
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: textarea
+    id: archivos
+    attributes:
+      label: Captura y archivo de registro
+      description: |
+        Arrastra aquí una captura de lo que viste y el archivo **kaptura.log**.
+        Para encontrarlo, pulsa **Windows + R**, escribe `%LOCALAPPDATA%\Kaptura\logs` y pulsa Enter.

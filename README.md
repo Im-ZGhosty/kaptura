@@ -113,6 +113,10 @@ Nació de una idea simple: **descargar un video no debería ser complicado**. Na
 - [ ] App para Android
 - [ ] Sección para convertir videos y audios que ya tienes a otros formatos
 
+## 🐞 ¿Encontraste un error?
+
+Abre un [reporte en GitHub](https://github.com/Im-ZGhosty/kaptura/issues/new/choose) y llena el formulario. También puedes proponer ideas desde ahí. Se necesita una cuenta de GitHub, que es gratis.
+
 ## 💜 Créditos
 
 Kaptura existe gracias a estos proyectos. ¡Gracias a todas las personas que los hacen posibles!

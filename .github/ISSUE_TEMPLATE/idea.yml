@@ -1,0 +1,17 @@
+name: 💡 Proponer una idea
+description: Algo que te gustaría que Kaptura hiciera.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Qué te gustaría?
+      description: Cuéntalo con tus palabras.
+    validations:
+      required: true
+  - type: textarea
+    id: para-que
+    attributes:
+      label: ¿Para qué te serviría?
+      description: Un ejemplo de cuándo lo usarías.
