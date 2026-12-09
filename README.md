@@ -40,16 +40,17 @@ Nació de una idea simple: **descargar un video no debería ser complicado**. Na
 
 | | |
 |---|---|
-| 🌐 **Muchas páginas** | YouTube, TikTok, Instagram, X, Twitch, Reddit, Vimeo y muchas más. |
+| 🌐 **Muchas páginas** | YouTube, TikTok, Instagram, X, Twitch, Reddit, Vimeo, Bilibili y muchas más, también links m3u8. |
 | 📚 **Varios a la vez** | Pega una lista de links y se descargan juntos, cada uno con su portada y su barra de progreso. |
-| 🎵 **Solo el audio** | Guarda la música en MP3, M4A, OPUS, FLAC o WAV. |
+| 📋 **Playlists y canales** | Elige con casillas qué videos de una playlist o un canal quieres bajar. |
+| 🎵 **Solo el audio** | Guarda la música en MP3, M4A, OPUS, FLAC o WAV, con portada, título y artista dentro del archivo. |
 | 💬 **Listo para WhatsApp** | Si un video no se puede mandar, Kaptura crea una copia que sí, sin tocar el original. |
 | 🎞️ **El formato que quieras** | MP4, MKV, AVI, WebM o MOV, sin perder calidad cuando no hace falta convertir. Ideal para editores de video. |
 | 👂 **Modo escucha** | Copias un link mientras navegas y Kaptura te pregunta si lo descarga. |
-| 👻 **Modo Fantasma** | Kaptura se esconde junto al reloj de Windows y te avisa con un pequeño aviso flotante. |
+| 👻 **Modo Fantasma** | Kaptura se esconde junto al reloj de Windows y te avisa con notificaciones de Windows, que nunca se ponen encima de tus juegos. |
 | 🚦 **Control de velocidad** | Pon un límite y decide cómo se reparte entre varias descargas: por igual, en orden o por prioridad. |
 | 🕘 **Historial** | Busca lo que ya descargaste y vuelve a bajarlo cuando quieras. |
-| 🔄 **Siempre al día** | Se actualiza sola, y también mantiene al día lo que descarga los videos para que siga funcionando cuando las páginas cambian. |
+| 🔄 **Siempre al día** | Te avisa cuando hay una versión nueva y mantiene al día lo que descarga los videos, para que siga funcionando cuando las páginas cambian. |
 
 ## 📸 Así se ve
 
@@ -75,12 +76,14 @@ Nació de una idea simple: **descargar un video no debería ser complicado**. Na
 
 ## 📥 Cómo instalarla
 
-1. Entra a **[Releases](https://github.com/Im-ZGhosty/kaptura/releases)** y descarga **`Kaptura-Setup-1.0.0b7.exe`** (o la versión más nueva).
+1. Entra a **[Releases](https://github.com/Im-ZGhosty/kaptura/releases)** y descarga **`Kaptura-Setup-1.0.0.exe`** (o la versión más nueva).
 2. Ábrelo y pulsa **Instalar**. No necesitas permisos de administrador.
-3. ¡Listo! A partir de ahí Kaptura se actualiza sola.
+3. ¡Listo! A partir de ahí Kaptura te avisa cuando haya una versión nueva.
 
 > [!NOTE]
-> Kaptura todavía no tiene firma digital, así que la primera vez Windows puede mostrar «Windows protegió tu PC». Pulsa **Más información** y luego **Ejecutar de todas formas**.
+> Kaptura todavía no tiene firma digital, así que Windows puede mostrar «Windows protegió tu PC» al abrir el instalador. Para evitarlo, antes de abrirlo haz clic derecho sobre él, elige **Propiedades**, marca **Desbloquear** y pulsa **Aceptar**. Si el aviso ya apareció, pulsa **Más información** y luego **Ejecutar de todas formas**.
+
+<div align="center"><img src="assets/desbloquear.gif" width="640" alt="Cómo desbloquear el instalador desde Propiedades"></div>
 
 ## 💻 Requisitos
 
@@ -106,12 +109,11 @@ Nació de una idea simple: **descargar un video no debería ser complicado**. Na
 ## 🗺️ Lo que viene
 
 - [x] App de escritorio con instalador propio y actualizaciones automáticas
-- [ ] Pruebas en Windows 10 y 11 y versión 1.0.0
-- [ ] Firma digital del instalador
+- [x] Pruebas en Windows 10 y 11 y versión 1.0.0
 - [ ] Menú del clic derecho de Windows y «Enviar a»: convertir para WhatsApp o extraer el audio sin abrir la app
 - [ ] Burbuja del fantasma: suelta archivos sobre ella para procesarlos al momento
-- [ ] App para Android
 - [ ] Sección para convertir videos y audios que ya tienes a otros formatos
+- [ ] App para Android
 
 ## 🐞 ¿Encontraste un error?
 
