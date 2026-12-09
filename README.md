@@ -75,7 +75,7 @@ Nació de una idea simple: **descargar un video no debería ser complicado**. Na
 
 ## 📥 Cómo instalarla
 
-1. Entra a **[Releases](https://github.com/Im-ZGhosty/kaptura/releases)** y descarga **`Kaptura-Setup-1.0.0b6.exe`** (o la versión más nueva).
+1. Entra a **[Releases](https://github.com/Im-ZGhosty/kaptura/releases)** y descarga **`Kaptura-Setup-1.0.0b7.exe`** (o la versión más nueva).
 2. Ábrelo y pulsa **Instalar**. No necesitas permisos de administrador.
 3. ¡Listo! A partir de ahí Kaptura se actualiza sola.
 
